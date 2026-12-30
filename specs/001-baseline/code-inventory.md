@@ -159,7 +159,7 @@ Maps production files under `src/` (baseline inventory kept in sync for worker-m
 | `Resources/config/routing.yaml` | Attribute-route import | FR-DI-001 |
 | `Resources/config/services.yaml` | Service and form wiring | FR-DI-001 |
 | `Resources/assets/src/cms_modal_controller.ts` | Stimulus controller for inline CMS modal flow | FR-ADM-002 |
-| `Resources/assets/src/cms_modal_controller.test.ts` | Co-located Vitest suite of the modal controller (FR-TEST, not shipped to hosts at runtime) | FR-ADM-002, FR-QA-001 |
+| `Resources/assets/src/cms_modal_controller.test.ts` | Co-located Vitest suite of the modal controller (not shipped to hosts at runtime) | FR-ADM-002, FR-QA-001 |
 | `Resources/assets/src/logger.ts` | House bundle logger: the once-per-page `📦 [page-layout-kit] script loaded` console line with the quiet switch; every other console level stays behind the debug flag (REQ-ASSETS-005) | FR-ASSET-001 |
 | `Resources/assets/src/logger.test.ts` | Co-located Vitest suite of the logger: banner with and without build id, both quiet switches, debug gate (not shipped) | FR-ASSET-001, FR-QA-001 |
 | `Resources/assets/src/logger-once.test.ts` | Co-located Vitest suite: the script-loaded banner prints once per logger name, also when a script is loaded twice (not shipped) | FR-ASSET-001, FR-QA-001 |
