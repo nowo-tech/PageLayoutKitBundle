@@ -9,9 +9,13 @@ How to manage ordered page blocks, render them publicly, and enable inline CMS e
 - [Standard Symfony and DDD / hexagonal hosts](#standard-symfony-and-ddd--hexagonal-hosts)
 - [Twig rendering](#twig-rendering)
 - [Inline CMS modals](#inline-cms-modals)
+  - [Registering the `cms-modal` Stimulus controller](#registering-the-cms-modal-stimulus-controller)
 - [Custom access logic](#custom-access-logic)
 - [Legacy migration command](#legacy-migration-command)
 - [Twig overrides](#twig-overrides)
+  - [Override vs upgrade (freeze rule)](#override-vs-upgrade-freeze-rule)
+  - [Procedure](#procedure)
+  - [Overridable templates](#overridable-templates)
 - [Rich text and host integration notes](#rich-text-and-host-integration-notes)
 - [Browser console](#browser-console)
 
